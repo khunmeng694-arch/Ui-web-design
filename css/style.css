@@ -1,0 +1,360 @@
+:root {
+    --primary: #3e2723;
+    --accent: #d84315;
+    --bg: #fdf8f5;
+    --text: #2c2c2c;
+    --white: #ffffff;
+    --radius: 10px;
+
+}
+
+body {
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap');
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+.navbar {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 15px 30px;
+    z-index: 10;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-link {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+.nav-link a:hover {
+    color: green;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200') center/cover no-repeat;
+    color: var(--white);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.grid3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--white);
+    height: 350px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+}
+
+.card .luy {
+    color: #c60b0b;
+
+}
+
+.card1 {
+    background-color: var(--white);
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+
+}
+
+.bade {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 5px 10px;
+    border-radius: 5px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.footer {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.btn-top {
+    background-color: var(--accent);
+    color: var(--white);
+    border: none;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+    border-radius: 10px;
+}
+
+thead {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+th,
+td {
+    padding: 5px 16px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: hsl(0, 12%, 83%);
+}
+
+.card3 {
+    background-color: var(--white);
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card3 img {
+    width: 100%;
+    height: 100%;
+}
+
+.card2 {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 25px;
+    gap: 20px;
+}
+
+.card2 p {
+    font-size: 18xp;
+    font-weight: bold;
+
+}
+
+.card4 {
+    background-color: var(--white);
+    padding: 10px 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.card4 iframe {
+    width: 450px;
+    border-radius: 10px;
+}
+
+.booking-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border: 1px solid #f0e8e1;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1f2937;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #1f2937;
+    background-color: #ffffff;
+    border: 1px solid #9ca3af;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #6b7280;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #d94814;
+    box-shadow: 0 0 0 3px rgba(217, 72, 20, 0.15);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea{
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+  height: 48px;
+}
+
+.submit-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 15px 34px;
+    background-color: #d94814;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.submit-btn:hover {
+    background-color: #b83b0e;
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+.contact-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.booking-card iframe{
+    height: 50%;
+    width: 400px;
+}
+
+@media (min-width: 600px) {
+    .navbar {
+        flex-direction: row;
+        gap: 0;
+    }
+
+    .product-grid,
+    .grid2{
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grid3 {
+        grid-template-columns: 1rf;
+    }
+
+    .card2,
+    .card4 {
+        display: flex;
+        flex-direction: row;
+        padding: 10px;
+
+    }
+    .contact-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+   
+}
