@@ -249,7 +249,7 @@ tbody tr:nth-child(even) {
 }
 
 .card4 iframe {
-    width: 100%;
+    width: 100%;    
     max-width: 450px;
     aspect-ratio: 16 / 9;
     height: auto;
@@ -365,12 +365,9 @@ select {
     grid-template-columns: 1fr;
     gap: 20px;
 }
-
-.booking-card iframe {
-    width: 100%;
-    height: 280px;
-    display: block;
-    border-radius: 10px;
+.booking-card iframe{
+    height: 50%;
+    width: 350px;
 }
 
 @media (min-width: 600px) {
