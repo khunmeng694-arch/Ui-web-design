@@ -328,7 +328,7 @@ select {
 }
 .booking-card iframe{
     height: 50%;
-    width: 400px;
+    width: 350px;
 }
 
 @media (min-width: 600px) {
